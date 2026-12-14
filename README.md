@@ -1,0 +1,27 @@
+# Blattwerk
+
+Eine Notiz-App für Android-Tablets. Du schreibst mit dem Stift oder dem Finger in Notizbücher, so wie auf Papier.
+
+## Herunterladen
+
+**[Blattwerk.apk herunterladen](https://github.com/mesutfilmeak34-hub/blattwerk/releases/latest/download/Blattwerk.apk)**
+
+1. Den Link oben am Tablet antippen.
+2. Die heruntergeladene Datei öffnen.
+3. Fragt Android nach „unbekannten Apps“: für den Browser erlauben und zurückgehen.
+4. Auf „Installieren“ tippen. Meldet sich Play Protect, unter „Weitere Details“ auf „Trotzdem installieren“ tippen.
+
+Huawei-Tablets mit HarmonyOS NEXT können keine Android-Apps installieren.
+
+## Was die App kann
+
+- 17 Stifte, darunter Bleistift, Füller, Kugelschreiber, Pinsel und Textmarker
+- Größe, Deckkraft und Farbe für jeden Stift einstellbar
+- Der Stift schreibt je nach Druck dicker oder dünner. Die Hand auf dem Bildschirm stört nicht
+- 150 Blattarten: liniert, kariert, Tabellen, Planer, Schulhefte und vieles mehr
+- 234 Cover für die Notizbücher, dazu eigene Fotos
+- Alle Notizen an einem Ort, mit Suche, Ordnern und Favoriten
+- Notizen mit PIN abschließen
+- Als PDF oder Bild teilen, Sicherung als Datei
+
+Alles bleibt auf dem Gerät. Es gibt keine Anmeldung und keine Werbung.
