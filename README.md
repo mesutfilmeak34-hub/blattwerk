@@ -17,7 +17,10 @@ Huawei-Tablets mit HarmonyOS NEXT können keine Android-Apps installieren.
 
 - 17 Stifte, darunter Bleistift, Füller, Kugelschreiber, Pinsel und Textmarker
 - Größe, Deckkraft und Farbe für jeden Stift einstellbar
-- Der Stift schreibt je nach Druck dicker oder dünner. Die Hand auf dem Bildschirm stört nicht
+- Der Stift reagiert auf Druck wie echte Stifte: fester drücken macht den Strich dicker und die Tinte kräftiger, leichter drücken macht sie heller. Das gilt für Füller, Kugelschreiber, Gelstift, Pinsel, Kalligrafie, Bleistift, Kohle, Kreide, Wasserfarbe und Sprühdose
+- Flüssiges Schreiben: die Tinte läuft dem Stift ein kleines Stück voraus, damit sie nicht hinterherhinkt. Auch lange Striche bleiben schnell
+- Scrollen ist schnell und weich, mit Schwung wie bei einem echten Blatt
+- Die Hand auf dem Bildschirm stört nicht
 - Zweimal auf den Huawei-Stift tippen wechselt zum Radierer und wieder zurück
 - Ganz unten weiterziehen gibt eine neue Seite
 - 150 Blattarten mit klaren Linien und schöner Schrift: liniert, kariert, Tabellen, Planer, Schulhefte und vieles mehr
