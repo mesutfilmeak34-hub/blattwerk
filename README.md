@@ -21,7 +21,7 @@ Huawei-Tablets mit HarmonyOS NEXT können keine Android-Apps installieren.
 - Zweimal auf den Huawei-Stift tippen wechselt zum Radierer und wieder zurück
 - Ganz unten weiterziehen gibt eine neue Seite
 - 150 Blattarten mit klaren Linien und schöner Schrift: liniert, kariert, Tabellen, Planer, Schulhefte und vieles mehr
-- 333 Cover für die Notizbücher: gemalte Landschaften, Pastell-Häuser, Blüten, Aquarell, Leder, Leinen und vieles mehr. Eigene Fotos gehen auch
+- 433 Cover für die Notizbücher in 30 Gruppen: Winter, Gipfel, Schwarzweiß, gemalte Landschaften, Pastell-Häuser, Blüten, Aquarell, Leder, Leinen und vieles mehr. Eigene Fotos gehen auch
 - Alle Notizen an einem Ort, mit Suche, Ordnern und Favoriten
 - Notizen mit PIN abschließen
 - Als PDF oder Bild teilen, Sicherung als Datei
