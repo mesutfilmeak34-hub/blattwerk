@@ -25,5 +25,7 @@ Huawei-Tablets mit HarmonyOS NEXT können keine Android-Apps installieren.
 - Alle Notizen an einem Ort, mit Suche, Ordnern und Favoriten
 - Notizen mit PIN abschließen
 - Als PDF oder Bild teilen, Sicherung als Datei
+- Alles exportieren: Liste als Tabelle (CSV), Schnellnotizen als Text, Notizbücher als PDF in einer ZIP-Datei
+- Automatische Sicherheitskopie: Geht der Speicher der App kaputt, kommen die Notizen beim nächsten Start von selbst zurück
 
 Alles bleibt auf dem Gerät. Es gibt keine Anmeldung und keine Werbung.
